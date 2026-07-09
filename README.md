@@ -25,3 +25,11 @@ Este proyecto tiene como finalidad automatizar la consulta y análisis de invent
 - API REST sobre HTTPS
 - JSON
 - CSV
+
+## Estructura del proyecto
+
+- data/: almacena archivos JSON y CSV.
+- src/: contiene el código fuente en Python.
+- docs/evidencias/: contiene las evidencias del laboratorio.
+- requirements.txt: lista las dependencias necesarias.
+- .gitignore: evita subir archivos innecesarios al repositorio.
