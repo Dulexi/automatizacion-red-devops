@@ -1,0 +1,6 @@
+id,nombre,tipo,ip,ubicacion,estado,sistema_operativo,ultima_revision
+1,Router-Core-01,Router,192.168.10.1,Data Center,activo,Cisco IOS XE,2026-07-08
+2,Switch-Acceso-01,Switch,192.168.10.10,Oficina Administrativa,activo,Cisco IOS,2026-07-08
+3,Firewall-Perimetral-01,Firewall,192.168.20.1,Data Center,inactivo,FortiOS,2026-07-07
+4,AccessPoint-Piso2-01,Access Point,192.168.30.15,Piso 2,activo,Cisco Mobility Express,2026-07-08
+5,Servidor-Monitoreo-01,Servidor,192.168.40.5,Data Center,mantenimiento,Ubuntu Server,2026-07-06
