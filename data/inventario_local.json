@@ -1,0 +1,54 @@
+{
+  "inventario": [
+    {
+      "id": 1,
+      "nombre": "Router-Core-01",
+      "tipo": "Router",
+      "ip": "192.168.10.1",
+      "ubicacion": "Data Center",
+      "estado": "activo",
+      "sistema_operativo": "Cisco IOS XE",
+      "ultima_revision": "2026-07-08"
+    },
+    {
+      "id": 2,
+      "nombre": "Switch-Acceso-01",
+      "tipo": "Switch",
+      "ip": "192.168.10.10",
+      "ubicacion": "Oficina Administrativa",
+      "estado": "activo",
+      "sistema_operativo": "Cisco IOS",
+      "ultima_revision": "2026-07-08"
+    },
+    {
+      "id": 3,
+      "nombre": "Firewall-Perimetral-01",
+      "tipo": "Firewall",
+      "ip": "192.168.20.1",
+      "ubicacion": "Data Center",
+      "estado": "inactivo",
+      "sistema_operativo": "FortiOS",
+      "ultima_revision": "2026-07-07"
+    },
+    {
+      "id": 4,
+      "nombre": "AccessPoint-Piso2-01",
+      "tipo": "Access Point",
+      "ip": "192.168.30.15",
+      "ubicacion": "Piso 2",
+      "estado": "activo",
+      "sistema_operativo": "Cisco Mobility Express",
+      "ultima_revision": "2026-07-08"
+    },
+    {
+      "id": 5,
+      "nombre": "Servidor-Monitoreo-01",
+      "tipo": "Servidor",
+      "ip": "192.168.40.5",
+      "ubicacion": "Data Center",
+      "estado": "mantenimiento",
+      "sistema_operativo": "Ubuntu Server",
+      "ultima_revision": "2026-07-06"
+    }
+  ]
+}
