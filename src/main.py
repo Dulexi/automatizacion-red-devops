@@ -1,5 +1,5 @@
 import os
-from api_client import obtener_inventario_api
+from api_client import obtener_inventario_api, probar_error_api
 from data_processor import (
     buscar_dispositivos,
     cargar_inventario_local,
@@ -38,7 +38,50 @@ def mostrar_menu():
     print("3. Contar dispositivos por estado")
     print("4. Exportar inventario a CSV")
     print("5. Consultar inventario desde API REST HTTPS")
+    print("6. Probar manejo de errores API REST")
     print("0. Salir")
+
+
+def mostrar_menu_errores_api():
+    """Muestra el submenú para probar errores de API REST."""
+    mostrar_titulo("Pruebas de errores API REST")
+    print("1. Probar error 401 Unauthorized")
+    print("2. Probar error 403 Forbidden")
+    print("3. Probar error 404 Not Found")
+    print("4. Probar error 500 Internal Server Error")
+    print("0. Volver al menú principal")
+
+
+def ejecutar_pruebas_errores_api():
+    """Ejecuta el submenú de pruebas de errores API."""
+    while True:
+        limpiar_pantalla()
+        mostrar_menu_errores_api()
+
+        opcion = input("\nSeleccione una opción: ")
+
+        if opcion == "1":
+            probar_error_api(401)
+            pausar()
+
+        elif opcion == "2":
+            probar_error_api(403)
+            pausar()
+
+        elif opcion == "3":
+            probar_error_api(404)
+            pausar()
+
+        elif opcion == "4":
+            probar_error_api(500)
+            pausar()
+
+        elif opcion == "0":
+            break
+
+        else:
+            print("\nOpción inválida. Intente nuevamente.")
+            pausar()
 
 
 def ejecutar_sistema():
@@ -78,6 +121,9 @@ def ejecutar_sistema():
             dispositivos = obtener_inventario_api()
             mostrar_dispositivos(dispositivos)
             pausar()
+
+        elif opcion == "6":
+            ejecutar_pruebas_errores_api()
 
         elif opcion == "0":
             print("\nSaliendo del sistema...")
