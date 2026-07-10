@@ -1,4 +1,5 @@
 import os
+from api_client import obtener_inventario_api
 from data_processor import (
     buscar_dispositivos,
     cargar_inventario_local,
@@ -36,6 +37,7 @@ def mostrar_menu():
     print("2. Buscar dispositivo")
     print("3. Contar dispositivos por estado")
     print("4. Exportar inventario a CSV")
+    print("5. Consultar inventario desde API REST HTTPS")
     print("0. Salir")
 
 
@@ -70,6 +72,11 @@ def ejecutar_sistema():
         elif opcion == "4":
             dispositivos = cargar_inventario_local(RUTA_INVENTARIO)
             exportar_inventario_csv(dispositivos, RUTA_CSV)
+            pausar()
+
+        elif opcion == "5":
+            dispositivos = obtener_inventario_api()
+            mostrar_dispositivos(dispositivos)
             pausar()
 
         elif opcion == "0":
